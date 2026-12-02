@@ -9,10 +9,10 @@
 - [x] Scroll-reveal hook
 
 ## Phase 2: Home
-- [ ] Hero with one-line headline and business line
-- [ ] "See the edit, drag the light" slider
-- [ ] Services preview, portfolio preview, how it works
-- [ ] Open-now badge placeholder, final call to action
+- [x] Hero with one-line headline and business line
+- [x] "See the edit, drag the light" slider
+- [x] Services preview, portfolio preview, how it works
+- [x] Open-now badge placeholder, final call to action
 
 ## Phase 3: About, Services, Portfolio
 - [ ] About page
