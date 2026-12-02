@@ -1,12 +1,12 @@
 # Build checklist
 
 ## Phase 1: Foundation
-- [ ] Next.js project created and builds
-- [ ] Colors, fonts, spacing set up
-- [ ] /data/content.ts created
-- [ ] Hamburger menu (top-left) and "Book a shoot" button (top-right)
-- [ ] Footer
-- [ ] Scroll-reveal hook
+- [x] Next.js project created and builds
+- [x] Colors, fonts, spacing set up
+- [x] /data/content.ts created
+- [x] Hamburger menu (top-left) and "Book a shoot" button (top-right)
+- [x] Footer
+- [x] Scroll-reveal hook
 
 ## Phase 2: Home
 - [ ] Hero with one-line headline and business line
