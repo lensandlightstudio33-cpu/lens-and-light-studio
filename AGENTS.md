@@ -19,7 +19,7 @@ The site, emails and chatbot NEVER state prices and NEVER confirm or promise a d
 Next.js (current stable, version pinned, App Router), TypeScript strict, Tailwind CSS, next/font, next/image, Zod. NO database, auth, CMS, UI kits or animation libraries. All content (services, quiz, hours, FAQ, contacts) lives in /data/content.ts. Only interactive parts are client components. Anything that reads the time or window renders after mount to avoid hydration errors.
 
 ## Design
-Bright, editorial, premium and modern—like a considered photography studio, never a template. Colors: warm ivory background #F8F6F1, white surface #FFFFFF, ink text #18201D, moss accent #3F6755, and soft clay detail #D9A68F. Headings: Playfair Display, with one moss word per headline. Body: Inter. Mobile-first, fast, perfect on phone and laptop. Scroll reveal via a small IntersectionObserver hook (items pop in one after another), disabled for prefers-reduced-motion.
+Warm, editorial, premium and modern—like a considered photography studio, never a template. Colors: porcelain background #FFF9F5, white surface #FFFFFF, espresso text #2B211E, terracotta accent #A74A35, and rose-clay detail #E7B7A5. Headings: Playfair Display, with one terracotta word per headline. Body: Inter. Mobile-first, fast, perfect on phone and laptop. Scroll reveal via a small IntersectionObserver hook (items pop in one after another), disabled for prefers-reduced-motion.
 
 ## Working rules
 1. Work on ONE phase at a time from CHECKLIST.md, then stop.
