@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { navigation } from "@/data/content";
 
 export function SiteHeader() {
@@ -12,7 +13,20 @@ export function SiteHeader() {
     return () => document.body.classList.remove("menu-open");
   }, [isMenuOpen]);
 
-  return (
+  const menu = isMenuOpen && typeof document !== "undefined" ? createPortal(
+    <div className="menu-panel" id="site-menu">
+      <nav aria-label="Main navigation">
+        {navigation.map((item) => (
+          <Link href={item.href} key={item.href} onClick={() => setIsMenuOpen(false)}>
+            {item.label}
+          </Link>
+        ))}
+      </nav>
+    </div>,
+    document.body,
+  ) : null;
+
+  return <>
     <header className="site-header">
       <button
         aria-controls="site-menu"
@@ -30,17 +44,7 @@ export function SiteHeader() {
         Book a shoot
       </Link>
 
-      {isMenuOpen ? (
-        <div className="menu-panel" id="site-menu">
-          <nav aria-label="Main navigation">
-            {navigation.map((item) => (
-              <Link href={item.href} key={item.href} onClick={() => setIsMenuOpen(false)}>
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-      ) : null}
     </header>
-  );
+    {menu}
+  </>;
 }
